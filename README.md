@@ -1,39 +1,19 @@
-# Przybylski Team Website V2
+# Przybylski Team website
 
-This is a multi-page static site designed for GitHub Pages.
+Public website at https://przybylskiteam.com, hosted by GitHub Pages from the existing repository. Nathan authorized launch December 4, 2026. See docs/LAUNCH-2026-12-04.md for scope and source checks.
 
-## Pages
+## Maintain content
 
-- `index.html` — homepage
-- `properties.html` — current listings, pendings, and previous sales
-- `property.html?id=sample-active-listing` — dynamic detail page for active/pending properties
-- `reviews.html` — review wall and review links
-- `contact.html` — full contact page with response-within-an-hour language
+Edit data/properties.json for the team's own listings and completed transactions. Verify price, status, represented side, permission and source before publishing. Keep land area separate from interior square footage. Never infer a closing date. Nathan's standing permission covers the team's own listings and sold homes. Hide records when current availability cannot be established. The 21 featured sold records are a collection, not a claim to a current total.
 
-## Update properties
+The site uses a manually maintained collection. No MLS/IDX feed is connected. Douglas at GEBOR is the proposed contact for approved access and integration requirements. Property search links currently open the team's Agresti site.
 
-Edit `data/properties.json`.
+Reviews are short attributed excerpts in data/reviews.json. No review feed is connected. Team portraits are in assets/images. Listing photographs have not been imported.
 
-Set `"status"` to:
+## Contact
 
-- `"active"` for current listings
-- `"pending"` for current pendings
-- `"sold"` for previous sales
+Phone, text and email links are available. The contact composer opens an email draft in the visitor's email app; it does not submit to a server or CRM. No hosted delivery is claimed.
 
-Active and pending properties use the detail page. Sold properties point to the contact page because previous sales do not need dedicated pages.
+## Validate and publish
 
-## Update reviews
-
-Edit `data/reviews.json`.
-
-True automatic Google/Zillow review pulling usually requires an approved API, official widget, or third-party review tool. For now this site safely displays approved review excerpts from the JSON file.
-
-## Images
-
-Place listing photos in the `images` folder and update the `"image"` path in `data/properties.json`, for example:
-
-```json
-"image": "images/123-main-st.jpg"
-```
-
-Keep your existing `images/Business-card.png` file for the homepage hero.
+Run node scripts/check.mjs and node --check assets/js/app.js. Publish changes through GitHub, preserving CNAME and existing DNS. Confirm the Pages build and public HTTPS pages after release. Previous commits provide rollback. scripts/launch.mjs is a historical one-time migration and should not be rerun on launched pages.
