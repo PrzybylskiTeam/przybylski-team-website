@@ -23,3 +23,6 @@
 
 /* Readable listing and contact labels */
 .property-photo-placeholder,.representation,.record-note,.listing-source,.impact-total small{font-size:.875rem}.topbar .wrap{font-size:.875rem}.brand .broker-brand{font-size:22px}.brand strong{font-size:22px}@media(max-width:760px){.brand .broker-brand,.brand strong{font-size:15px}.topbar .wrap{font-size:.875rem}}
+
+/* Matched listing and sold-home photography */
+.property-photo-link{display:block;overflow:hidden;background:var(--navy)}.property-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .25s}.property-photo-link:hover .property-photo{transform:scale(1.03)}@media(prefers-reduced-motion:reduce){.property-photo{transition:none}}

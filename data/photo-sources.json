@@ -1,0 +1,162 @@
+{
+  "checkedAt": "2026-12-05",
+  "permissionBasis": "Standing team authorization for own listings and sold properties",
+  "photos": [
+    {
+      "id": "3019-caughey-rd",
+      "url": "https://photos.zillowstatic.com/fp/42fc1554b256aa8225d63c10a2cf70ab-cc_ft_960.jpg",
+      "path": "assets/images/properties/3019-caughey-rd.jpg",
+      "bytes": 201267
+    },
+    {
+      "id": "1502-pasadena-dr",
+      "url": "https://photos.zillowstatic.com/fp/25b8e34d97823e480b4ef469856cf1c1-cc_ft_960.jpg",
+      "path": "assets/images/properties/1502-pasadena-dr.jpg",
+      "bytes": 207732
+    },
+    {
+      "id": "212-shelhamer-dr",
+      "url": "https://photos.zillowstatic.com/fp/d949de6a8858d91c7cf713df13b6ae4e-cc_ft_960.jpg",
+      "path": "assets/images/properties/212-shelhamer-dr.jpg",
+      "bytes": 242090
+    },
+    {
+      "id": "5820-lake-pleasant-rd",
+      "url": "https://photos.zillowstatic.com/fp/1c809ea8ef6b57bfac8f8a7794ad5709-cc_ft_960.jpg",
+      "path": "assets/images/properties/5820-lake-pleasant-rd.jpg",
+      "bytes": 214370
+    },
+    {
+      "id": "3825-trask-ave",
+      "url": "https://photos.zillowstatic.com/fp/6b75413f95e138d4953a9b59a362a347-cc_ft_960.jpg",
+      "path": "assets/images/properties/3825-trask-ave.jpg",
+      "bytes": 245241
+    },
+    {
+      "id": "2602-e-26th-st",
+      "url": "https://photos.zillowstatic.com/fp/0f26c163a2f030aac6f90ac309a5617e-cc_ft_960.jpg",
+      "path": "assets/images/properties/2602-e-26th-st.jpg",
+      "bytes": 135483
+    },
+    {
+      "id": "3810-picidilli-hill-rd",
+      "url": "https://photos.zillowstatic.com/fp/417f68377071766cc6ddc7cb87781505-cc_ft_960.jpg",
+      "path": "assets/images/properties/3810-picidilli-hill-rd.jpg",
+      "bytes": 121626
+    },
+    {
+      "id": "1117-w-21st-st",
+      "url": "https://photos.zillowstatic.com/fp/95e13bb4e76c2d4b1b8719f0832232f8-cc_ft_960.jpg",
+      "path": "assets/images/properties/1117-w-21st-st.jpg",
+      "bytes": 128512
+    },
+    {
+      "id": "26511-lincolnville-rd",
+      "url": "https://photos.zillowstatic.com/fp/19413a8e686b3a65866b7314283e72a1-cc_ft_960.jpg",
+      "path": "assets/images/properties/26511-lincolnville-rd.jpg",
+      "bytes": 184409
+    },
+    {
+      "id": "426-e-11th-st",
+      "url": "https://photos.zillowstatic.com/fp/c6ea53af07a598eb3f3ddf2081153e25-cc_ft_960.jpg",
+      "path": "assets/images/properties/426-e-11th-st.jpg",
+      "bytes": 274999
+    },
+    {
+      "id": "1208-w-11th-st",
+      "url": "https://photos.zillowstatic.com/fp/35f6b0dc9cb02bff9c6585214d5dec09-cc_ft_960.jpg",
+      "path": "assets/images/properties/1208-w-11th-st.jpg",
+      "bytes": 146923
+    },
+    {
+      "id": "3025-old-french-rd",
+      "url": "https://images.homes.com/listings/102/6697631854-539312802/3025-old-french-rd-erie-pa-primaryphoto.jpg",
+      "path": "assets/images/properties/3025-old-french-rd.jpg",
+      "bytes": 293204
+    },
+    {
+      "id": "6946-w-lake-rd",
+      "url": "https://photos.zillowstatic.com/fp/61e6a632147da179e9b4ef4e429b1085-cc_ft_960.jpg",
+      "path": "assets/images/properties/6946-w-lake-rd.jpg",
+      "bytes": 199916
+    },
+    {
+      "id": "210-andrews-park-blvd",
+      "url": "https://photos.zillowstatic.com/fp/5ff85a32d33ae17172610febaa6666b1-cc_ft_960.jpg",
+      "path": "assets/images/properties/210-andrews-park-blvd.jpg",
+      "bytes": 316450
+    },
+    {
+      "id": "2045-water-st",
+      "url": "https://photos.zillowstatic.com/fp/422aaa9c36f3f5742ba11bb5e6c22d5b-p_h.jpg",
+      "path": "assets/images/properties/2045-water-st.jpg",
+      "bytes": 56659
+    },
+    {
+      "id": "2663-w-6th-st",
+      "url": "https://photos.zillowstatic.com/fp/46896aa9353f5db721952dd09d8124d0-p_h.jpg",
+      "path": "assets/images/properties/2663-w-6th-st.jpg",
+      "bytes": 53518
+    },
+    {
+      "id": "3713-davison-rd",
+      "url": "https://photos.zillowstatic.com/fp/b45884f9d1538eeb75bd25f8e13ad1bc-p_h.jpg",
+      "path": "assets/images/properties/3713-davison-rd.jpg",
+      "bytes": 74821
+    },
+    {
+      "id": "303-e-lakeview-blvd",
+      "url": "https://photos.zillowstatic.com/fp/c29e8ccbb8f7065bbdaf6cc212ed7bbc-p_h.jpg",
+      "path": "assets/images/properties/303-e-lakeview-blvd.jpg",
+      "bytes": 63760
+    },
+    {
+      "id": "3901-wagner-ave",
+      "url": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81d87892f39f54ccfc7466198cb94886-full.webp",
+      "path": "assets/images/properties/3901-wagner-ave.webp",
+      "bytes": 110714
+    },
+    {
+      "id": "5526-stone-run-dr",
+      "url": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/20e44498a0364126b27346b5772ad0d1-full.webp",
+      "path": "assets/images/properties/5526-stone-run-dr.webp",
+      "bytes": 146490
+    },
+    {
+      "id": "3304-regis-dr",
+      "url": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/df3b3e917d8deb6b5b09ec57c12fee58-full.webp",
+      "path": "assets/images/properties/3304-regis-dr.webp",
+      "bytes": 162108
+    },
+    {
+      "id": "11070-cervone-dr",
+      "url": "https://photos.zillowstatic.com/fp/4212b045310a95d1b3146cfafd9c73f7-cc_ft_960.jpg",
+      "path": "assets/images/properties/11070-cervone-dr.jpg",
+      "bytes": 173044
+    },
+    {
+      "id": "12081-angling-rd",
+      "url": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d2f609ebe676c66402b3b0d14197acba-full.webp",
+      "path": "assets/images/properties/12081-angling-rd.webp",
+      "bytes": 177380
+    },
+    {
+      "id": "3723-court-ave",
+      "url": "https://ssl.cdn-redfin.com/photo/399/bigphoto/050/193050_3.jpg",
+      "path": "assets/images/properties/3723-court-ave.jpg",
+      "bytes": 479319
+    },
+    {
+      "id": "3855-route-215-9",
+      "url": "https://photos.zillowstatic.com/fp/05dcaecaa06380c6e3cd862041829bc2-p_h.jpg",
+      "path": "assets/images/properties/3855-route-215-9.jpg",
+      "bytes": 71041
+    },
+    {
+      "id": "1109-nagle-rd",
+      "url": "https://photos.zillowstatic.com/fp/60d233d841eb1c482515859fdb095d8f-p_h.jpg",
+      "path": "assets/images/properties/1109-nagle-rd.jpg",
+      "bytes": 56986
+    }
+  ]
+}

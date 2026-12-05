@@ -44,9 +44,11 @@
       "marketingApproved": true,
       "photoPermission": true,
       "sourceNote": "Public listing page reviewed December 4, 2026: $88,999, 6.63-acre unimproved land. Public-source check, not a direct MLS connection.",
-      "image": "",
+      "image": "assets/images/properties/6946-w-lake-rd.jpg",
       "gallery": [],
-      "permissionBasis": "Standing authorization from Nathan Przybylski on 2026-11-15 for team listings and sold homes."
+      "permissionBasis": "Standing authorization from Nathan Przybylski on 2026-11-15 for team listings and sold homes.",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/61e6a632147da179e9b4ef4e429b1085-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "210-andrews-park-blvd",
@@ -69,9 +71,11 @@
       "marketingApproved": true,
       "photoPermission": true,
       "sourceNote": "Public listing page reviewed December 4, 2026: pending at $194,900. Public-source check, not a direct MLS connection.",
-      "image": "",
+      "image": "assets/images/properties/210-andrews-park-blvd.jpg",
       "gallery": [],
-      "permissionBasis": "Standing authorization from Nathan Przybylski on 2026-11-15 for team listings and sold homes."
+      "permissionBasis": "Standing authorization from Nathan Przybylski on 2026-11-15 for team listings and sold homes.",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/5ff85a32d33ae17172610febaa6666b1-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "2045-water-st",
@@ -93,7 +97,10 @@
       "saleOrder": 1,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/2045-water-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/422aaa9c36f3f5742ba11bb5e6c22d5b-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "2663-w-6th-st",
@@ -115,7 +122,10 @@
       "saleOrder": 2,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/2663-w-6th-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/46896aa9353f5db721952dd09d8124d0-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3713-davison-rd",
@@ -137,7 +147,10 @@
       "saleOrder": 3,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3713-davison-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/b45884f9d1538eeb75bd25f8e13ad1bc-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3723-court-ave",
@@ -159,7 +172,10 @@
       "saleOrder": 4,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3723-court-ave.jpg",
+      "photoSourceUrl": "https://ssl.cdn-redfin.com/photo/399/bigphoto/050/193050_3.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3019-caughey-rd",
@@ -181,7 +197,10 @@
       "saleOrder": 5,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3019-caughey-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/42fc1554b256aa8225d63c10a2cf70ab-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3901-wagner-ave",
@@ -203,7 +222,10 @@
       "saleOrder": 6,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3901-wagner-ave.webp",
+      "photoSourceUrl": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/81d87892f39f54ccfc7466198cb94886-full.webp",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "1502-pasadena-dr",
@@ -225,7 +247,10 @@
       "saleOrder": 7,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/1502-pasadena-dr.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/25b8e34d97823e480b4ef469856cf1c1-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "212-shelhamer-dr",
@@ -247,7 +272,10 @@
       "saleOrder": 8,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/212-shelhamer-dr.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/d949de6a8858d91c7cf713df13b6ae4e-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "11070-cervone-dr",
@@ -269,7 +297,10 @@
       "saleOrder": 9,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/11070-cervone-dr.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/4212b045310a95d1b3146cfafd9c73f7-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "5820-lake-pleasant-rd",
@@ -291,7 +322,10 @@
       "saleOrder": 10,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/5820-lake-pleasant-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/1c809ea8ef6b57bfac8f8a7794ad5709-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "5526-stone-run-dr",
@@ -313,7 +347,10 @@
       "saleOrder": 11,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/5526-stone-run-dr.webp",
+      "photoSourceUrl": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/20e44498a0364126b27346b5772ad0d1-full.webp",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3304-regis-dr",
@@ -335,7 +372,10 @@
       "saleOrder": 12,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3304-regis-dr.webp",
+      "photoSourceUrl": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/df3b3e917d8deb6b5b09ec57c12fee58-full.webp",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3825-trask-ave",
@@ -357,7 +397,10 @@
       "saleOrder": 13,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3825-trask-ave.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/6b75413f95e138d4953a9b59a362a347-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "12081-angling-rd",
@@ -379,7 +422,10 @@
       "saleOrder": 14,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/12081-angling-rd.webp",
+      "photoSourceUrl": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/d2f609ebe676c66402b3b0d14197acba-full.webp",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "2602-e-26th-st",
@@ -401,7 +447,10 @@
       "saleOrder": 15,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/2602-e-26th-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/0f26c163a2f030aac6f90ac309a5617e-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3810-picidilli-hill-rd",
@@ -423,7 +472,10 @@
       "saleOrder": 16,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3810-picidilli-hill-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/417f68377071766cc6ddc7cb87781505-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "1117-w-21st-st",
@@ -445,7 +497,10 @@
       "saleOrder": 17,
       "attribution": "Represented the seller · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/1117-w-21st-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/95e13bb4e76c2d4b1b8719f0832232f8-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "26511-lincolnville-rd",
@@ -467,7 +522,10 @@
       "saleOrder": 18,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/26511-lincolnville-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/19413a8e686b3a65866b7314283e72a1-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "426-e-11th-st",
@@ -486,7 +544,10 @@
       "saleOrder": 19,
       "attribution": "Represented the seller · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/426-e-11th-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/c6ea53af07a598eb3f3ddf2081153e25-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "1208-w-11th-st",
@@ -508,7 +569,10 @@
       "saleOrder": 20,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/1208-w-11th-st.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/35f6b0dc9cb02bff9c6585214d5dec09-cc_ft_960.jpg",
+      "photoVerifiedAt": "2026-12-05"
     },
     {
       "id": "3025-old-french-rd",
@@ -530,7 +594,89 @@
       "saleOrder": 21,
       "attribution": "Represented the buyer · Closed sale",
       "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
-      "externalLink": "https://przybylskiteam.tryagresti.com/"
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "image": "assets/images/properties/3025-old-french-rd.jpg",
+      "photoSourceUrl": "https://images.homes.com/listings/102/6697631854-539312802/3025-old-french-rd-erie-pa-primaryphoto.jpg",
+      "photoVerifiedAt": "2026-12-05"
+    },
+    {
+      "propertyType": "Home",
+      "propertyCategory": "residential",
+      "published": true,
+      "marketingApproved": true,
+      "photoPermission": true,
+      "verifiedAt": "2026-12-05",
+      "sortDate": "2026-12-05",
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "attribution": "Agresti Real Estate · GEMLS",
+      "permissionBasis": "Standing authorization from Nathan for team listings and sold homes.",
+      "id": "303-e-lakeview-blvd",
+      "address": "303 E Lakeview Blvd",
+      "city": "Erie, PA 16504",
+      "price": "$199,900",
+      "beds": "4",
+      "baths": "2",
+      "sqft": "1,400",
+      "status": "active",
+      "representedSide": "Seller",
+      "mls": "194458",
+      "description": "Hardwood floors throughout, four bedrooms and two full baths, plus an additional parcel. Two additional unfinished, unheated rooms offer potential for future bedrooms, with additional unfinished bathroom space. Extra spaces are not included in the finished bedroom and bathroom counts.",
+      "sourceUrl": "https://www.homes.com/property/303-e-lakeview-blvd-erie-pa/8emj1j989cll5/",
+      "image": "assets/images/properties/303-e-lakeview-blvd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/c29e8ccbb8f7065bbdaf6cc212ed7bbc-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
+    },
+    {
+      "propertyType": "Home",
+      "propertyCategory": "residential",
+      "published": true,
+      "marketingApproved": true,
+      "photoPermission": true,
+      "verifiedAt": "2026-12-05",
+      "sortDate": "2026-12-05",
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "attribution": "Represented the buyer · Closed sale",
+      "permissionBasis": "Standing authorization from Nathan for team listings and sold homes.",
+      "id": "1109-nagle-rd",
+      "address": "1109 Nagle Rd",
+      "city": "Erie, PA 16511",
+      "soldPrice": "$294,900",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1,470",
+      "status": "sold",
+      "representedSide": "Buyer",
+      "saleOrder": -1,
+      "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
+      "image": "assets/images/properties/1109-nagle-rd.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/60d233d841eb1c482515859fdb095d8f-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
+    },
+    {
+      "propertyType": "Manufactured home",
+      "propertyCategory": "residential",
+      "published": true,
+      "marketingApproved": true,
+      "photoPermission": true,
+      "verifiedAt": "2026-12-05",
+      "sortDate": "2026-12-05",
+      "externalLink": "https://przybylskiteam.tryagresti.com/",
+      "attribution": "Represented the buyer · Closed sale",
+      "permissionBasis": "Standing authorization from Nathan for team listings and sold homes.",
+      "id": "3855-route-215-9",
+      "address": "3855 Route 215 Hwy #9",
+      "city": "East Springfield, PA 16411",
+      "soldPrice": "$55,000",
+      "beds": "3",
+      "baths": "1",
+      "sqft": "938",
+      "status": "sold",
+      "representedSide": "Buyer",
+      "saleOrder": -2,
+      "sourceUrl": "https://www.zillow.com/profile/AlexisNatePrzybylski",
+      "image": "assets/images/properties/3855-route-215-9.jpg",
+      "photoSourceUrl": "https://photos.zillowstatic.com/fp/05dcaecaa06380c6e3cd862041829bc2-p_h.jpg",
+      "photoVerifiedAt": "2026-12-05"
     }
   ]
 }

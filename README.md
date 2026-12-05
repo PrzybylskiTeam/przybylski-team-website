@@ -8,7 +8,7 @@ Edit data/properties.json for the team's own listings and completed transactions
 
 The site uses a manually maintained collection. No MLS/IDX feed is connected. Douglas at GEBOR is the proposed contact for approved access and integration requirements. Property search links currently open the team's Agresti site.
 
-Reviews are short attributed excerpts in data/reviews.json. No review feed is connected. Team portraits are in assets/images. Listing photographs have not been imported.
+Reviews are short attributed excerpts in data/reviews.json. No review feed is connected. Team portraits are in assets/images. Matched property cover photographs are stored in assets/images/properties, with source URLs in data/photo-sources.json. The homepage running total is maintained from Brokermint in data/site.json and is separate from the featured sold collection. This is a verified snapshot, not an automatic CRM sync.
 
 ## Contact
 
