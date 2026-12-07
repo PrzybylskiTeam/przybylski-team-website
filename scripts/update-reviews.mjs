@@ -31,6 +31,7 @@ fs.writeFileSync(path.join(root,'data/reviews.json'),JSON.stringify({collection:
 const appPath=path.join(root,'assets/js/app.js');let app=fs.readFileSync(appPath,'utf8');
 app=app.replace("r.reuseBasis === 'short-attributed-excerpt'","['short-attributed-excerpt','user-provided-screenshot','attributed-summary'].includes(r.reuseBasis)");
 app=app.replace("<blockquote>\"${e(r.quote)}\"</blockquote>","${r.summary?`<p>${e(r.quote)}</p>`:`<blockquote>\"${e(r.quote)}\"</blockquote>`}");
+app=app.replace('<blockquote>“${e(r.quote)}”</blockquote>','${r.summary?`<p>${e(r.quote)}</p>`:`<blockquote>“${e(r.quote)}”</blockquote>`}');
 app=app.replace("[r.excerpt?'Selected excerpt':'',displayDate(r.date)]","[r.summary?'Review summary':r.excerpt?'Review excerpt':'',displayDate(r.date)||r.dateLabel||'']");
 app=app.replace("${'?'.repeat(r.rating)}","${'★'.repeat(r.rating)}");
 fs.writeFileSync(appPath,app);
