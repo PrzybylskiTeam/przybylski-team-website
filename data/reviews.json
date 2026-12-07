@@ -3,10 +3,10 @@
     "checkedAt": "2026-12-07",
     "zillowVerified": 8,
     "googleProfileCount": 8,
-    "googleAccessible": 3,
+    "googleAccessible": 8,
     "facebookScreenshots": 6,
-    "googleRemaining": 5,
-    "notes": "Google limited view requires sign-in for five remaining reviews. Facebook screenshot dates lack years. Reviews from different platforms are separate entries, not unique client counts."
+    "googleRemaining": 0,
+    "notes": "Eight complete Google reviews supplied in screenshots. Seven Zillow reviews and Facebook Katarina remain truncated in screenshots. Cross-platform reviews remain separate entries."
   },
   "reviews": [
     {
@@ -111,10 +111,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-10-27",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "I had a wonderful experience working with Nate and Alexis. They were extremely helpful and responsive throughout the entire home buying process. I was a first-time home buyer, and they explained everything to me, as well as answered all my questions. They were always flexible ...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-julias38",
@@ -124,10 +127,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-10-26",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Alexis and Nate were so amazing. Working with this realtor was an amazing experience from start to finish! They were professional, knowledgeable, responsive, and truly dedicated to making the entire process as smooth and stress-free as possible. They answered all our questions, k...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-carlene-williams",
@@ -137,10 +143,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-09-15",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Alexis and Nate helped us find our home! We are so grateful for all they did to help us find a place to call our own. They know what to look for with what would or would not be approved for our loan. They consistently answered our random questions and helped us feel really at eas...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-charlotte-floravit",
@@ -150,10 +159,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-07-23",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Alexis and Nate are a dynamic duo! Not only were they responsive and knowledgeable but also fun!! Highly recommend!!! If I could give 10 stars, I would!!!",
+      "excerpt": false,
+      "sourceNote": "Complete consumer review supplied in screenshot."
     },
     {
       "id": "zillow-brandon",
@@ -163,10 +175,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-07-08",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Working with them both was great. Met Nate first great guy knows his way around a house which is good. Looking forward to continuing our workship Alexis I just met to look at house and she is also very knowledgeable about homes. Which is great to know that both of these realtors ...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-murtaza-skendari",
@@ -176,10 +191,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-06-24",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "I had an excellent experience working with this team throughout my home-buying journey. As a first-time homebuyer with a mortgage, I had many questions and concerns, but they were always patient, responsive, and willing to explain every step of the process. They took the time to...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-mdeonzawa",
@@ -189,10 +207,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-01-07",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Nate, did a wonderful job. I was very set in what I wanted and he and the rest of the team made sure that they checked as many of my boxes as I they could. The home I ultimately went with. Was the first home I saved. But, the last I looked at physically I actually told Nate I did...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "zillow-j-b",
@@ -202,10 +223,13 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "date": "2026-01-07",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Nathan is a true professional in Real Estate investment across a broad range of offerings in the region. He has personally guided our family through a recent home purchase in the area from out of state and his insight has always been honest, accurate and to our benefit. 100% reco...",
+      "excerpt": true,
+      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
     },
     {
       "id": "google-shadow-hannold",
@@ -215,9 +239,12 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Alexis and Nate were wonderful and so helpful when we bought our house. They made the process as stress free as they could. If you need a realtor I highly recommend using Alexis and Nate they are amazing to work with!",
+      "excerpt": false,
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
     },
     {
       "id": "google-nicole-wiemken",
@@ -227,9 +254,12 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "I would absolutely recommend Nate and Alexis for prospective home buyers. I recently closed on my first home last month with them and I could not imagine that process without them. They were very professional and responsive to all of my communication. They were able to always get me in contact with the correct people and answered all of my questions. They were excellent advocates for me at closing as well. First time homebuyers if you are feeling overwhelmed look no further, you will not find a harder working, organized, and kind duo than these two!",
+      "excerpt": false,
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
     },
     {
       "id": "google-julia-s",
@@ -239,9 +269,82 @@
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
-      "reuseBasis": "source-link",
+      "reuseBasis": "user-provided-screenshot",
       "rating": 5,
-      "linkOnly": true
+      "linkOnly": false,
+      "quote": "Absolutely fantastic realtor! Their professionalism, attention to detail, and dedication exceeded all expectations. They were always available to answer questions, provided great guidance, and made sure every step of the process was handled with care. It's clear they truly value their clients and take pride in their work. I would recommend them without hesitation to anyone looking for an exceptional real estate experience. Five stars all the way!",
+      "excerpt": false,
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
+    },
+    {
+      "id": "google-shane-harney",
+      "platform": "Google",
+      "name": "Shane Harney",
+      "link": "https://maps.app.goo.gl/sVFNAjqcumCKHVKeA",
+      "approved": true,
+      "quote": "Nate and Alexis are very committed to their profession, and work well together. I have no doubts together they would always have their clients best interest at heart. If anyone is looking for a realtor to move forward with either the speedy sale of a home or finding the home of their dreams you should give this fantastic husband and wife team a try.",
+      "linkOnly": false,
+      "excerpt": false,
+      "rating": 5,
+      "reuseBasis": "user-provided-screenshot",
+      "verifiedAt": "2026-12-07",
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
+    },
+    {
+      "id": "google-carlene-kern",
+      "platform": "Google",
+      "name": "Carlene Kern",
+      "link": "https://maps.app.goo.gl/sVFNAjqcumCKHVKeA",
+      "approved": true,
+      "quote": "They helped us through this whole process amazingly! Thank you for helping us find our home! ❤️❤️",
+      "linkOnly": false,
+      "excerpt": false,
+      "rating": 5,
+      "reuseBasis": "user-provided-screenshot",
+      "verifiedAt": "2026-12-07",
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
+    },
+    {
+      "id": "google-katarina-swank",
+      "platform": "Google",
+      "name": "Katarina Swank",
+      "link": "https://maps.app.goo.gl/sVFNAjqcumCKHVKeA",
+      "approved": true,
+      "quote": "We truly couldn’t have asked for a better experience! From the very beginning, they were both so kind, patient, and genuinely invested in helping us find the right home. They made what could have been a stressful process feel so much easier, and we always felt like we could reach out with any question or concern. It was such a pleasure working with them both, and we’re so grateful for everything they did to help us get into our new home. We would absolutely recommend them to anyone looking for realtors who truly care about their clients!",
+      "linkOnly": false,
+      "excerpt": false,
+      "rating": 5,
+      "reuseBasis": "user-provided-screenshot",
+      "verifiedAt": "2026-12-07",
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
+    },
+    {
+      "id": "google-kerri-rotunda",
+      "platform": "Google",
+      "name": "Kerri Rotunda",
+      "link": "https://maps.app.goo.gl/sVFNAjqcumCKHVKeA",
+      "approved": true,
+      "quote": "Amazing to work with & extremely thorough! Great team!! Highly recommend!",
+      "linkOnly": false,
+      "excerpt": false,
+      "rating": 5,
+      "reuseBasis": "user-provided-screenshot",
+      "verifiedAt": "2026-12-07",
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
+    },
+    {
+      "id": "google-nick",
+      "platform": "Google",
+      "name": "Nick",
+      "link": "https://maps.app.goo.gl/sVFNAjqcumCKHVKeA",
+      "approved": true,
+      "quote": "Being in the real estate industry on the mortgage side of the biz, I'm normally the one who is asking folks to do reviews for me, so when Alexis and Nate asked if I would share, I figured, why not?\nThey sent a signed sales agreement for a mutual client to me on Sunday May 31st with a closing date of June 24th meaning we had about 3 weeks to get everything cleared. Together, we got that done! They were great to have working with me side-by-side during this process. If I needed something, they were quick to respond, offered help, and were also easy to work with. Real Estate transactions have a way of getting stressful, so having someone like Alexis and Nate to help guide you through the process is very valuable. I find that clients often match the energy of their agent, and having a calm hand, like the Przybylskis, to help guide you is very valuable! Looking forward to working with Alexis and Nate again!",
+      "linkOnly": false,
+      "excerpt": false,
+      "rating": 5,
+      "reuseBasis": "user-provided-screenshot",
+      "verifiedAt": "2026-12-07",
+      "sourceNote": "Complete consumer review transcribed from user-provided screenshot. Relative dates not converted to inferred calendar dates."
     }
   ]
 }
