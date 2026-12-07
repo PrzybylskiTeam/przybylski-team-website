@@ -90,18 +90,18 @@
       "sourceNote": "Screenshot ends at See more; remaining words not supplied."
     },
     {
-      "id": "client-review-client-name-not-shown-",
-      "platform": "Client review",
-      "name": "Client (name not shown)",
+      "id": "zillow-dzawa",
+      "platform": "Zillow",
+      "name": "Dzawa",
       "quote": "Nathan is a true professional in Real Estate investment across a broad range of offerings in the region. He has personally guided our family through a recent home purchase and his insight has always been honest, accurate and to our benefit. He is also very responsive in communication which helped put us at ease. We are now in our lovely home thanks to him and Danielle at Agresti! 100% recommend",
-      "link": "",
+      "link": "https://www.zillow.com/profile/AlexisNatePrzybylski#reviews",
       "approved": true,
       "verifiedAt": "2026-12-07",
       "featured": false,
       "excerpt": false,
       "reuseBasis": "user-provided-screenshot",
       "permissionToPublish": true,
-      "sourceNote": "User-provided screenshot has no visible reviewer name or platform. Not attributed to a guessed person."
+      "sourceNote": "Reviewer display name and Zillow source confirmed by Nathan; wording from supplied screenshot."
     },
     {
       "id": "zillow-nicole-wiemken",
