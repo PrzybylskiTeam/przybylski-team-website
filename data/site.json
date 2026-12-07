@@ -23,7 +23,7 @@
   "integrations": {
     "listingFeed": "not connected",
     "reviewFeed": "not connected",
-    "contactDelivery": "email draft only; no server submission",
+    "contactDelivery": "Formspree direct submission to team inbox; endpoint mwlbplqj",
     "facebook": "conflicting profile IDs; verify before adding",
     "cms": "legacy git-gateway not verified"
   },

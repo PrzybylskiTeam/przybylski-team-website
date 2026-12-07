@@ -47,5 +47,22 @@ const reviewGroups=[...document.querySelectorAll('[data-reviews]')];
 if(reviewGroups.length)json('data/reviews.json').then(data=>{const all=newest(visibleReviews(data.reviews||[]));for(const grid of reviewGroups){const rows=grid.dataset.limit?all.filter(r=>r.featured).slice(0,Number(grid.dataset.limit)):all;grid.innerHTML=rows.length?rows.map(r=>`<article class="review-card"><div class="review-source-bar"><span class="review-platform">${e(r.platform)}</span>${Number.isInteger(r.rating)?`<span class="stars" aria-label="${r.rating} out of 5 stars">${'★'.repeat(r.rating)}</span>`:''}</div>${r.linkOnly?'':`<blockquote>“${e(r.quote)}”</blockquote>`}<cite>${e(r.name)}</cite><p class="muted">${[r.excerpt?'Screenshot excerpt':'',displayDate(r.date)||r.dateLabel||''].filter(Boolean).join(' · ')}</p>${safeURL(r.link)?`<a class="text-link" href="${e(safeURL(r.link))}" target="_blank" rel="noopener noreferrer">Read ${r.linkOnly?'the full review':'on '+e(r.platform)}${r.linkOnly?' on '+e(r.platform):''}</a>`:''}</article>`).join(''):'<p>Read our client reviews on <a href="reviews.html">our reviews page</a>.</p>';}}).catch(()=>{reviewGroups.forEach(grid=>grid.innerHTML=empty('Client stories are temporarily unavailable.','Please try again later or get in touch with our team.'));});
 json('data/site.json').then(site=>{if(Number.isInteger(site.production?.closedTransactions)&&site.production.closedTransactions>=0)document.querySelectorAll('[data-closed-total]').forEach(el=>el.textContent=String(site.production.closedTransactions));const links=(site.socialLinks||[]).filter(s=>s.verified===true&&safeURL(s.url));if(links.length)document.querySelectorAll('[data-social-links]').forEach(el=>{el.className='social-links';el.innerHTML=links.map(s=>`<a href="${e(safeURL(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.label)}</a>`).join('');});}).catch(()=>{});
 const form=document.querySelector('#contact-form');
-if(form){const interest=params.get('interest');if(['buying','selling','value','question'].includes(interest))form.elements.interest.value=interest;const property=params.get('property');if(property)form.elements.message.value=`I'd like to learn more about ${property.slice(0,250)}.`;form.addEventListener('submit',event=>{event.preventDefault();if(!form.reportValidity())return;const values=Object.fromEntries(new FormData(form));values.interest=form.elements.interest.selectedOptions[0].text;const result=document.querySelector('#draft-result');result.hidden=false;result.innerHTML=`<strong>Your draft is ready. Nothing has been sent.</strong><p>Open your email app, review the message, and send it there. If no app opens, email PrzybylskiTeam@TryAgresti.com directly or call us.</p><a class="button" href="${e(mailDraft(values))}">Open email draft</a>`;});form.addEventListener('input',()=>{document.querySelector('#draft-result').hidden=true;});}
-
+if(form){
+ const interest=params.get('interest');if(['buying','selling','value','question'].includes(interest))form.elements.interest.value=interest;
+ const property=params.get('property');if(property)form.elements.message.value=`I'd like to learn more about ${property.slice(0,250)}.`;
+ let sending=false;
+ form.addEventListener('submit',async event=>{
+  event.preventDefault();if(sending||!form.reportValidity())return;
+  const button=form.querySelector('[type="submit"]'),result=document.querySelector('#contact-result');
+  sending=true;button.disabled=true;button.textContent='Sending…';form.setAttribute('aria-busy','true');result.hidden=false;result.textContent='Sending your message…';
+  const body=new FormData(form);body.set('interest',form.elements.interest.selectedOptions[0].text);body.set('source','Przybylski Team website');body.set('page',location.origin+location.pathname);body.set('subject','New website inquiry');
+  try{
+   const response=await fetch("https://formspree.io/f/mwlbplqj",{method:'POST',body,headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
+   const data=await response.json().catch(()=>({}));
+   if(!response.ok||data.ok!==true)throw Error('Submission not confirmed');
+   result.textContent='Thank you! Your message has been submitted to Alexis and Nate.';form.reset();
+  }catch{
+   result.textContent='We couldn’t confirm your message was sent. Your information is still here. Please call 814.482.3344 or email PrzybylskiTeam@TryAgresti.com. If you retry, your message may be submitted twice.';
+  }finally{sending=false;button.disabled=false;button.textContent='Send message';form.removeAttribute('aria-busy');}
+ });
+}

@@ -12,7 +12,7 @@ Reviews are short attributed excerpts in data/reviews.json. No review feed is co
 
 ## Contact
 
-Phone, text and email links are available. The contact composer opens an email draft in the visitor's email app; it does not submit to a server or CRM. No hosted delivery is claimed.
+Phone, text and email links are available. The contact form posts directly to Formspree endpoint mwlbplqj, configured for PrzybylskiTeam@TryAgresti.com. The page confirms an accepted submission, blocks concurrent sends, and preserves entered text on failure. No CRM or Ylopo enrollment is connected. Monitor the Formspree plan submission allowance and inbox delivery.
 
 ## Validate and publish
 
