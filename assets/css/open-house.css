@@ -1,0 +1,15 @@
+.open-house-feature{display:grid;grid-template-columns:1fr 1fr;background:#0b203c;color:#fff;margin-block:36px;overflow:hidden;border-top:4px solid #c9ae69}
+.open-house-photo{display:block;min-width:0;overflow:hidden}
+.open-house-photo img{display:block;width:100%;height:100%;min-height:360px;object-fit:cover}
+.open-house-copy{padding:36px 40px}
+.open-house-copy .eyebrow{color:#e5cc91;margin-top:0}
+.open-house-copy h2{color:#fff;font-size:clamp(30px,3vw,43px);line-height:1.12;margin:14px 0 20px}
+.open-house-address{font-size:20px;font-weight:700;line-height:1.4}
+.open-house-address span{display:block;font-size:14px;font-weight:400;color:#d8dfe7}
+.open-house-date{font-size:20px;line-height:1.6;color:#e5cc91;font-weight:700}
+.open-house-date span{color:#fff}
+.open-house-copy>p:last-of-type{color:#e2e7ee;line-height:1.65;max-width:38em}
+.open-house-copy .button{margin-top:12px;background:#fff;color:#0b203c;border-color:#fff}
+.open-house-copy .button:hover{background:#e5cc91;border-color:#e5cc91}
+.open-house-badge{display:inline-block;padding:8px 12px;margin:0 0 16px;background:#7f1d32;color:#fff;font-size:12px;font-weight:700;line-height:1.5;border-radius:3px}
+@media(max-width:700px){.open-house-feature{grid-template-columns:1fr;margin-block:24px}.open-house-photo img{height:220px;min-height:0}.open-house-copy{padding:26px 24px}.open-house-copy h2{font-size:32px}.open-house-date{font-size:18px}}
