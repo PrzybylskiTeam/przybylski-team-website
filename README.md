@@ -17,3 +17,7 @@ Phone, text and email links are available. The contact form posts directly to Fo
 ## Validate and publish
 
 Run node scripts/check.mjs and node --check assets/js/app.js. Publish changes through GitHub, preserving CNAME and existing DNS. Confirm the Pages build and public HTTPS pages after release. Previous commits provide rollback. scripts/launch.mjs is a historical one-time migration and should not be rerun on launched pages.
+
+## Website analytics
+
+GA4 stream G-RVMK3PX8KL (Przybylski Team website) is installed on all pages with optional analytics consent. Eastern reporting time; advertising signals disabled in code. Events: page_view, view_listing (listing_id), contact_click (contact_method), generate_lead only after Formspree confirms acceptance. No form contents are sent to Analytics. Campaign labels and public listing IDs are retained; other query strings are omitted. Privacy page and footer preferences explain and control collection. Search Console HTML verification remains in index.html. Do not remove it.

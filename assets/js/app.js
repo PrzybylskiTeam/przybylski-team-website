@@ -60,7 +60,7 @@ if(form){
    const response=await fetch("https://formspree.io/f/mwlbplqj",{method:'POST',body,headers:{Accept:'application/json'},signal:AbortSignal.timeout(20000)});
    const data=await response.json().catch(()=>({}));
    if(!response.ok||data.ok!==true)throw Error('Submission not confirmed');
-   result.textContent='Thank you! Your message has been submitted to Alexis and Nate.';form.reset();
+   result.textContent='Thank you! Your message has been submitted to Alexis and Nate.';form.reset();document.dispatchEvent(new Event('website-inquiry-sent'));
   }catch{
    result.textContent='We couldn’t confirm your message was sent. Your information is still here. Please call 814.482.3344 or email PrzybylskiTeam@TryAgresti.com. If you retry, your message may be submitted twice.';
   }finally{sending=false;button.disabled=false;button.textContent='Send message';form.removeAttribute('aria-busy');}
