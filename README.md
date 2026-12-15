@@ -21,3 +21,7 @@ Run node scripts/check.mjs and node --check assets/js/app.js. Publish changes th
 ## Website analytics
 
 GA4 stream G-RVMK3PX8KL (Przybylski Team website) is installed on all pages with optional analytics consent. Eastern reporting time; advertising signals disabled in code. Events: page_view, view_listing (listing_id), contact_click (contact_method), generate_lead only after Formspree confirms acceptance. No form contents are sent to Analytics. Campaign labels and public listing IDs are retained; other query strings are omitted. Privacy page and footer preferences explain and control collection. Search Console HTML verification remains in index.html. Do not remove it.
+
+## Phone call bookings
+
+Contact page embeds the Google Calendar appointment schedule owned by natesellserie@gmail.com. Thirty-minute phone calls, weekdays 10 a.m.–5 p.m. America/New_York, three-hour minimum notice, fifteen-minute buffer, sixty-day booking horizon. Requires name, email, phone, and reason for call. Google sends organizer and attendee calendar invitations. Checks only Nate\'s primary calendar (free-plan limitation); Nathan explicitly chose this on December 15, 2026 and will maintain busy blocks there. Family and Follow Up Boss calendars are not checked. Edit hours, availability, questions and invitations in the Google Calendar booking schedule, not the website HTML. Public embed: https://calendar.google.com/calendar/appointments/schedules/AcZssZ1AhG801I4a9OM6lGNmxk9TEDGUbVRbr5ktR78_sg0G909RxOLrZe8CpeZk78p4V04iqoH-74MV?gv=true
