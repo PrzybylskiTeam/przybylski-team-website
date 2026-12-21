@@ -1,0 +1,32 @@
+# Website upkeep
+
+## 2026-12-21 — America/New_York
+
+Base main: dd906b4a249b497e2ef2a67d51fe5b6af6aec7d7. Read current main, README, docs/AUDIT-2026-11-13.md and docs/LAUNCH-2026-12-04.md before changes; no earlier scheduled upkeep log existed. Older audit/launch descriptions are historical, not current integration settings.
+
+### Verified changes
+
+- Expanded the existing Katarina Swank Facebook recommendation and J B Zillow review; replaced only their truncated wording with the complete original consumer text. No new review entry, inferred date/rating, or grammar edit. Existing screenshot reuse authorization retained.
+- Recorded the confirmed Facebook page in internal integration metadata. Preserved the user-confirmed Dzawa name and all existing review entries.
+- No listing price/status, property photograph, event or production count changed. Thirty-three unique transaction IDs were returned as closed for the two verified team users; shared records deduplicated. Families helped remains 33. No private transaction details copied into the website or this log.
+
+### Reviewed sources and limits
+
+- [BoldTrail BackOffice](https://my.brokermint.com/): Agresti account, both team users, all returned participant transaction pages (176 unique records, below 1,000-record limit). 33 unique closed records; no increase from the previous verified count. Current team seller/pending records also checked. Private contract prices are never substituted for public listing prices.
+- [Team broker profile](https://team.tryagresti.com/erie-office/alexis-and-nate-przybylski): current featured listings show Lakeview at $194,900 and West Lake at $88,999. Broker home/search pages load; individual Lakeview detail initially returned a loading shell, so not treated as a complete detail/event check.
+- [Zillow profile](https://www.zillow.com/profile/AlexisNatePrzybylski): live browser shows 23 sales, two for-sale properties and eight reviews. Recent sales already in the featured collection. Browser values supersede stale search-engine snapshots for this check. All eight reviewer identities match existing entries; J B expanded. Zillow property history still shows Andrews Park pending at $194,900 and West Lake at $88,999.
+- [Google reviews](https://maps.app.goo.gl/sVFNAjqcumCKHVKeA): short link failed in web retrieval but succeeded in the signed-in browser. Eight reviews and all eight existing reviewer identities visible; no new reviewer identified. No assumption that a failed web fetch meant no changes.
+- [Facebook](https://www.facebook.com/profile.php?id=61592413332077): saved session accessible without credentials. Three recommendations exposed (Katarina, Charlotte, Ennis), all already present; older screenshot recommendations retained. Katarina expanded. Recent visible team posts reviewed through December 6, including December 8 buyer congratulations and the original Lakeview listing; no independently verified upcoming open house obtained.
+- GEBOR/MLS direct feed remains unconnected. Public syndicated pages are corroborating sources, not a direct MLS review. Expired December 12 Lakeview promotion remains disabled; no new event published.
+
+### Conflicts / next resume point
+
+- ACTIONABLE: Lakeview price conflict: broker profile/live Zillow $194,900; BackOffice $189,900; website last verified $199,900. Retain last verified website value pending current MLS/broker confirmation. Do not use an old syndicated “OPEN TODAY” label to recreate the expired December 12 event.
+- West Lake: broker/live Zillow $88,999 versus stale BackOffice $129,900. Retained $88,999; no price increase inferred.
+- Cranberry is pending in BackOffice; its private contract amount is not a verified public asking price. Keep unpublished until public listing facts and an approved matching photo are verified. Chestnut seller-side pending record likewise lacks a verified public display package. Do not publish buyer-only pending transactions as team listings.
+- Existing Dzawa text differs from the live J B review while the separate mdeonzawa review is present. Preserve explicit user name correction and existing text; resolve source attribution before merging/removing anything.
+- Next run: read this log and fresh main; recheck conflicts and broker detail availability, upcoming event dates, new closed IDs and review identities. Expand review controls as needed. Alert only on a newly actionable change/blocker; avoid repeating unchanged conflicts.
+
+### Release
+
+Validation and deployment results are recorded below after publication. Resolve this entry's commit through Git history; content release SHA will be appended after deployment verification.

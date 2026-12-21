@@ -1,12 +1,13 @@
 {
   "collection": {
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-21",
     "zillowVerified": 8,
     "googleProfileCount": 8,
     "googleAccessible": 8,
     "facebookScreenshots": 6,
     "googleRemaining": 0,
-    "notes": "Eight complete Google reviews and seven complete Zillow reviews supplied in screenshots. J B Zillow and Katarina Facebook remain truncated; endings not inferred. Cross-platform reviews remain separate entries."
+    "notes": "Google displayed eight reviews and Zillow displayed eight reviews on December 21, 2026; no new reviewer entries identified. Facebook currently exposed three recommendations; six historical screenshot entries are retained. Katarina Facebook and J B Zillow were expanded and their full wording restored. Existing user-confirmed Dzawa attribution is retained; its separate older text requires reconciliation before any merge or rename. Cross-platform reviews remain separate entries; collection is not claimed complete across all sources.",
+    "facebookAccessible": 3
   },
   "reviews": [
     {
@@ -79,15 +80,15 @@
       "id": "facebook-katarina-swank",
       "platform": "Facebook",
       "name": "Katarina Swank",
-      "quote": "We truly couldn’t have asked for a better experience! From the very beginning, they were both so kind, patient, and genuinely invested in helping us find the right home. They made what could have been a stressful process feel so much easier, and we always felt like we could reach out with any question or concern. It was such a pleasure working with them both, and we’re so grateful for everything they did to help us get into our new ho…",
+      "quote": "We truly couldn’t have asked for a better experience! From the very beginning, they were both so kind, patient, and genuinely invested in helping us find the right home. They made what could have been a stressful process feel so much easier, and we always felt like we could reach out with any question or concern. It was such a pleasure working with them both, and we’re so grateful for everything they did to help us get into our new home. We would absolutely recommend them to anyone looking for realtors who truly care about their clients!",
       "link": "https://www.facebook.com/profile.php?id=61592413332077&sk=reviews",
       "approved": true,
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-21",
       "featured": false,
-      "excerpt": true,
+      "excerpt": false,
       "reuseBasis": "user-provided-screenshot",
       "dateLabel": "September 1",
-      "sourceNote": "Screenshot ends at See more; remaining words not supplied."
+      "sourceNote": "Existing user-supplied review expanded with See more on the authenticated team Facebook reviews page; complete consumer wording preserved."
     },
     {
       "id": "zillow-dzawa",
@@ -221,15 +222,15 @@
       "name": "J B",
       "link": "https://www.zillow.com/profile/AlexisNatePrzybylski#reviews",
       "approved": true,
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-21",
       "featured": false,
       "reuseBasis": "user-provided-screenshot",
       "date": "2026-01-07",
       "rating": 5,
       "linkOnly": false,
-      "quote": "Nathan is a true professional in Real Estate investment across a broad range of offerings in the region. He has personally guided our family through a recent home purchase in the area from out of state and his insight has always been honest, accurate and to our benefit. 100% reco...",
-      "excerpt": true,
-      "sourceNote": "Screenshot ends at Show more. Exact visible wording retained; remainder needed."
+      "quote": "Nathan is a true professional in Real Estate investment across a broad range of offerings in the region. He has personally guided our family through a recent home purchase in the area from out of state and his insight has always been honest, accurate and to our benefit. 100% recommend",
+      "excerpt": false,
+      "sourceNote": "Existing user-supplied review expanded with Show more on the live Zillow profile; complete consumer wording preserved."
     },
     {
       "id": "google-shadow-hannold",
