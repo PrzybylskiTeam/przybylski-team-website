@@ -620,11 +620,12 @@
       "status": "active",
       "representedSide": "Seller",
       "mls": "194458",
-      "description": "Hardwood floors throughout, four bedrooms and two full baths, plus an additional parcel. Two additional unfinished, unheated rooms offer potential for future bedrooms, with additional unfinished bathroom space. Extra spaces are not included in the finished bedroom and bathroom counts.",
+      "description": "Seller offering up to $5,000 in concessions toward the buyer’s eligible closing costs and/or a mortgage interest rate buydown, subject to lender approval and the terms of an accepted offer. Hardwood floors throughout, four bedrooms and two full baths, plus an additional parcel. Two additional unfinished, unheated rooms offer potential for future bedrooms, with additional unfinished bathroom space. Extra spaces are not included in the finished bedroom and bathroom counts.",
       "sourceUrl": "https://www.homes.com/property/303-e-lakeview-blvd-erie-pa/8emj1j989cll5/",
       "image": "assets/images/properties/303-e-lakeview-blvd.jpg",
       "photoSourceUrl": "https://photos.zillowstatic.com/fp/c29e8ccbb8f7065bbdaf6cc212ed7bbc-p_h.jpg",
-      "photoVerifiedAt": "2026-12-05"
+      "photoVerifiedAt": "2026-12-05",
+      "sourceNote": "Broker detail checked December 21, 2026: active; public seller-concession wording verified. Price conflict held for confirmation: broker/live Zillow $194,900 versus BackOffice $189,900. Website retains last verified $199,900; do not infer a new price."
     },
     {
       "propertyType": "Home",
