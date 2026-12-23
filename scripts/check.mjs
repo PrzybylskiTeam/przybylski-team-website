@@ -32,12 +32,12 @@ assert(app.includes('href="${e(`property.html?id=${encodeURIComponent(p.id)}`)}"
 assert.equal(fs.readFileSync(path.join(root,'CNAME'),'utf8').trim(),'przybylskiteam.com');
 for(const p of visible){assert(p.photoPermission&&p.image,`${p.id}: missing authorized photo`);const bytes=fs.readFileSync(path.join(root,p.image));assert(bytes.length>2000,`${p.id}: empty photo`);assert((bytes[0]===255&&bytes[1]===216)||bytes.toString('ascii',0,4)==='RIFF',`${p.id}: invalid image`);}
 const site=JSON.parse(fs.readFileSync(path.join(root,'data/site.json'),'utf8'));
-assert.equal(site.production.closedTransactions,33);
+assert.equal(site.production.closedTransactions,34);
 assert.equal(site.production.source,'Brokermint');
 const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
-assert(index.includes('data-closed-total>33'));
+assert(index.includes('data-closed-total>34'));
 assert(!index.includes('data-sold-total'));
 assert(app.includes("document.querySelectorAll('[data-closed-total]')"));
 assert(app.includes('class="property-photo"'));
 assert(!app.includes('property-photo-placeholder'));
-console.log(`PASS: ${files.length} pages, local links/assets, ${visible.length} matched image files, 23 featured sold records, independent 33-transaction Brokermint total, status checks and safe rendering.`);
+console.log(`PASS: ${files.length} pages, local links/assets, ${visible.length} matched image files, 23 featured sold records, independent 34-transaction Brokermint total, status checks and safe rendering.`);
