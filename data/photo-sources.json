@@ -157,6 +157,13 @@
       "url": "https://photos.zillowstatic.com/fp/60d233d841eb1c482515859fdb095d8f-p_h.jpg",
       "path": "assets/images/properties/1109-nagle-rd.jpg",
       "bytes": 56986
+    },
+    {
+      "id": "2423-cranberry-st",
+      "url": "https://photos.zillowstatic.com/fp/343f85f787f5a6e9fdb18761a59e8b52-cc_ft_960.jpg",
+      "path": "assets/images/properties/2423-cranberry-st.jpg",
+      "bytes": 252720,
+      "checkedAt": "2026-12-24"
     }
   ]
 }
