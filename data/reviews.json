@@ -1,12 +1,12 @@
 {
   "collection": {
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-25",
     "zillowVerified": 8,
-    "googleProfileCount": 8,
-    "googleAccessible": 5,
+    "googleProfileCount": 9,
+    "googleAccessible": 3,
     "facebookScreenshots": 6,
-    "googleRemaining": 3,
-    "notes": "Latest December 21, 2026 afternoon check: Zillow displayed eight reviews, all expanded and compared; no new reviewer. Google displayed eight total but exposed only five existing reviews in the signed-out view; the remaining three require sign-in and were not rechecked. Facebook exposed three existing recommendations; six historical screenshot entries are retained. Nicole Zillow wording restored from the complete live review. Existing user-confirmed Dzawa attribution and its prior source-reconciliation hold are retained. Cross-platform reviews remain separate entries; collection is not claimed complete across all sources.",
+    "googleRemaining": 6,
+    "notes": "December 25, 2026: Zillow shows eight existing reviews, all opened and expanded; Facebook exposes three existing recommendations, Katarina expanded. Google now shows nine reviews (up from eight), but the signed-out view exposes only Shadow Hannold, Nicole Wiemken and Julia S; expanded texts match existing records. Six other reviews, including the newly indicated review, require sign-in. More reviews and Sort reviews both prompt sign-in; normal sign-in reaches a blank Google account-identifier form without a saved session. New review identity/date/full text are unverified and remain unpublished; verified Google source link is retained in data/site.json. Six historical Facebook screenshot entries and all existing review wording are retained. Preserve the user-confirmed Dzawa attribution and prior source-reconciliation hold. Cross-platform reviews remain separate; collection is not claimed complete across sources.",
     "facebookAccessible": 3
   },
   "reviews": [
